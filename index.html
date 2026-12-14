@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naser Mohamed – Senior iOS Developer</title>
+<meta name="claude:search" content="Link-in-bio page for Naser Mohamed, a senior iOS developer in Cairo. Has contact buttons, links to his live App Store apps, and his tech stack. Similar to a Linktree profile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg1:#e9efff; --bg2:#f7f9ff; --card:#ffffff; --ink:#14213d; --muted:#4d5b78; --line:#d6dcea; --accent:#1f5eff; --accent-ink:#ffffff;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg1:#0b1226; --bg2:#0e1424; --card:#161e33; --ink:#e8ecf7; --muted:#9aa7c4; --line:#27314d; --accent:#6c97ff; --accent-ink:#0e1424;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg1:#0b1226; --bg2:#0e1424; --card:#161e33; --ink:#e8ecf7; --muted:#9aa7c4; --line:#27314d; --accent:#6c97ff; --accent-ink:#0e1424;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;min-height:100vh;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:480px;margin:0 auto;padding:44px 20px 56px;text-align:center}
+.avatar{width:96px;height:96px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);font:700 2rem "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:.02em}
+h1{font:700 1.8rem/1.15 "Bricolage Grotesque",system-ui,sans-serif;margin:0}
+.role{color:var(--muted);margin:6px 0 0}
+.bio{color:var(--muted);font-size:.97rem;margin:14px auto 0;max-width:36ch}
+.icons{display:flex;justify-content:center;gap:14px;margin:22px 0 8px}
+.icons a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.icons svg{width:22px;height:22px;fill:currentColor}
+h2{font:700 1.05rem "Bricolage Grotesque",system-ui,sans-serif;margin:30px 0 12px;text-align:left;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.link{display:block;text-align:left;padding:15px 18px;margin:0 0 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;transition:transform .15s ease,border-color .15s ease}
+.link small{display:block;font-weight:400;color:var(--muted);font-size:.9rem;margin-top:2px}
+.link:hover{transform:translateY(-2px);border-color:var(--accent)}
+.link.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);text-align:center}
+.link.primary small{color:inherit;opacity:.85}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;text-align:left}
+.chip{padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:.9rem}
+.note{color:var(--muted);font-size:.9rem;text-align:left;margin:4px 0 0}
+footer{margin-top:36px;color:var(--muted);font-size:.85rem}
+@media (prefers-reduced-motion:reduce){.link{transition:none}.link:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="avatar" aria-hidden="true">NA</div>
+  <h1>Naser Mohamed</h1>
+  <p class="role">Senior iOS Developer, Cairo, Egypt</p>
+  <p class="bio">12+ years building and shipping iOS apps in Swift and SwiftUI, with a focus on clean architecture and modular codebases.</p>
+
+  <div class="icons">
+    <a href="mailto:naser.elbakary92@gmail.com" aria-label="Email">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4.6 7H4v.6l8 5.3 8-5.3V7h-.6L12 12.2ZM4 17h16V9.9l-8 5.3-8-5.3V17Z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/in/naserelbakary" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></svg>
+    </a>
+  </div>
+
+  <a class="link primary" href="mailto:naser.elbakary92@gmail.com">Get in touch<small>naser.elbakary92@gmail.com</small></a>
+  <a class="link" href="/portfolio/">Portfolio<small>My apps, my role on each, and the results</small></a>
+  <a class="link" href="https://www.linkedin.com/in/naserelbakary">LinkedIn<small>Experience and recommendations</small></a>
+
+  <h2>Live apps</h2>
+  <a class="link" href="https://apps.apple.com/app/id1357112032">SameSystem Check-in<small>Rebuilt the iOS app, owned architecture, modularized with Swift Package Manager</small></a>
+  <a class="link" href="https://apps.apple.com/app/id1555868079">Gym Manager<small>Side project: Arabic and English app for gym owners, trainers and members</small></a>
+  <p class="note">Earlier apps (Beuti+, Nagwa Studio, Nagwa Tutoring, Amana 940) are no longer on the App Store.</p>
+
+  <h2>Tech stack</h2>
+  <div class="chips">
+    <span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">UIKit</span><span class="chip">Objective-C</span>
+    <span class="chip">Combine</span><span class="chip">Swift Package Manager</span><span class="chip">MVVM</span><span class="chip">Clean Architecture</span>
+    <span class="chip">VIPER</span><span class="chip">Firebase</span><span class="chip">Push notifications</span><span class="chip">WebRTC</span>
+    <span class="chip">CallKit</span><span class="chip">Core Data</span><span class="chip">Realm</span><span class="chip">fastlane</span>
+    <span class="chip">Jenkins</span><span class="chip">Flutter</span>
+  </div>
+
+  <footer>Open to new opportunities.</footer>
+</main>
+</body>
+</html>

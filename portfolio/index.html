@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naser Mohamed – Senior iOS Developer Portfolio</title>
+<meta name="claude:search" content="Portfolio of Naser Mohamed, a senior iOS developer from Cairo with 12+ years of experience. Lists five published App Store apps with his role on each, plus skills in Swift, SwiftUI, architecture and modularization. Resembles a developer resume or app portfolio page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f5f7fb; --surface:#ffffff; --ink:#14213d; --muted:#4d5b78; --line:#d6dcea; --accent:#1f5eff; --accent-ink:#ffffff;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1424; --surface:#161e33; --ink:#e8ecf7; --muted:#9aa7c4; --line:#27314d; --accent:#6c97ff; --accent-ink:#0e1424;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1424; --surface:#161e33; --ink:#e8ecf7; --muted:#9aa7c4; --line:#27314d; --accent:#6c97ff; --accent-ink:#0e1424;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:56px 24px 72px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(2.2rem,6vw,3.4rem);font-weight:700;letter-spacing:-.02em}
+.role{font-size:1.2rem;color:var(--muted);margin:10px 0 0}
+.intro{max-width:62ch;margin:22px 0 0}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:600}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h2{font-size:1.5rem;margin:64px 0 8px}
+.sub{color:var(--muted);margin:0 0 20px}
+.app{display:grid;grid-template-columns:120px 1fr;gap:8px 24px;padding:28px 0;border-top:1px solid var(--line)}
+.app:last-child{border-bottom:1px solid var(--line)}
+.years{color:var(--muted);font-weight:600;padding-top:4px}
+h3{font-size:1.45rem;font-weight:700}
+.company{color:var(--muted);margin:4px 0 12px}
+.app ul{margin:0 0 14px;padding-left:20px;max-width:64ch}
+.app li{margin:5px 0}
+.app a{color:var(--accent);font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.skill h3{font-size:1.05rem;margin-bottom:6px}
+.skill p{margin:0;color:var(--muted);font-size:.97rem}
+footer{margin-top:64px;color:var(--muted);font-size:.95rem}
+@media (max-width:600px){
+  main{padding-top:36px}
+  .app{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Naser Mohamed Hasanien Afifi</h1>
+    <p class="role">Senior iOS Developer, Cairo, Egypt</p>
+    <p class="intro">I have built and shipped iOS apps for over 12 years. I own architecture decisions, split large apps into maintainable modules, and mentor other developers. I also build web and mobile apps with Flutter.</p>
+    <div class="contact">
+      <a class="btn primary" href="mailto:naser.elbakary92@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/naserelbakary">LinkedIn profile</a>
+    </div>
+  </header>
+
+  <h2>Apps I have shipped</h2>
+  <p class="sub">SameSystem Check-in and Gym Manager are live on the App Store. The earlier apps are no longer available there.</p>
+
+  <section class="app">
+    <div class="years">2019 to 2026</div>
+    <div>
+      <h3>SameSystem Check-in</h3>
+      <p class="company">SameSystem, senior iOS developer (remote)</p>
+      <ul>
+        <li>Rebuilt and revamped the whole app, delivering its full feature set.</li>
+        <li>Owned architecture and technical decisions across product, design, QA and backend.</li>
+        <li>Split the app into Swift Package Manager modules (networking, shared UI components, features). This reduced build time and merge conflicts and sped up feature delivery.</li>
+        <li>Implemented push notifications with Firebase.</li>
+      </ul>
+      <a href="https://itunes.apple.com/app/id1357112032">View on the App Store</a>
+    </div>
+  </section>
+
+  <section class="app">
+    <div class="years">2021 to present</div>
+    <div>
+      <h3>Gym Manager</h3>
+      <p class="company">Side project, partner and iOS developer</p>
+      <ul>
+        <li>Developed the iOS app in Arabic and English for gym owners, trainers and members.</li>
+        <li>Features include subscription offers and renewals, class booking with trainer selection, personalized training and nutrition plans, multi-branch support and daily visit tracking.</li>
+        <li>Built in partnership with a small team of friends.</li>
+      </ul>
+      <a href="https://apps.apple.com/app/id1555868079">View on the App Store</a>
+    </div>
+  </section>
+
+  <section class="app">
+    <div class="years">2018 to 2019</div>
+    <div>
+      <h3>Beuti+</h3>
+      <p class="company">Beuti, senior iOS developer (remote)</p>
+      <ul>
+        <li>Rebuilt the app from scratch and owned its architecture and technical decisions.</li>
+        <li>Added new features with the team and took part in the full development life cycle.</li>
+        <li>Worked as scrum master alongside iOS development.</li>
+      </ul>
+      <p class="company">No longer available on the App Store</p>
+    </div>
+  </section>
+
+  <section class="app">
+    <div class="years">2017 to 2018</div>
+    <div>
+      <h3>Nagwa Studio</h3>
+      <p class="company">Nagwa, senior iOS developer</p>
+      <ul>
+        <li>Refactored and stabilized the app, and added new features.</li>
+        <li>Designed and built reusable custom UI components.</li>
+      </ul>
+      <p class="company">No longer available on the App Store</p>
+    </div>
+  </section>
+
+  <section class="app">
+    <div class="years">2017 to 2018</div>
+    <div>
+      <h3>Nagwa Tutoring</h3>
+      <p class="company">Nagwa, senior iOS developer</p>
+      <ul>
+        <li>Member of the Nagwa mobile team that built and refactored the company&rsquo;s iOS apps.</li>
+      </ul>
+      <p class="company">No longer available on the App Store</p>
+    </div>
+  </section>
+
+  <section class="app">
+    <div class="years">Earlier work</div>
+    <div>
+      <h3>Amana 940</h3>
+      <p class="company">Published iOS app from earlier in my career</p>
+      <p class="company">No longer available on the App Store</p>
+    </div>
+  </section>
+
+  <h2>What I work with</h2>
+  <p class="sub">The tools and practices I use most.</p>
+  <div class="skills">
+    <div class="skill"><h3>Languages and UI</h3><p>Swift, Objective-C, SwiftUI, UIKit, Auto Layout, Flutter and Dart</p></div>
+    <div class="skill"><h3>Architecture</h3><p>MVVM, Clean Architecture, VIPER, modularization with Swift Package Manager</p></div>
+    <div class="skill"><h3>Real-time and networking</h3><p>REST, GraphQL, push notifications, WebRTC, VoIP, CallKit</p></div>
+    <div class="skill"><h3>Quality and delivery</h3><p>Unit testing, code review, SonarQube, Jenkins, fastlane, Firebase</p></div>
+  </div>
+
+  <footer>Based in Cairo, Egypt. Available for new opportunities.</footer>
+</main>
+</body>
+</html>
